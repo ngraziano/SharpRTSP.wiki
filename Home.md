@@ -2,7 +2,7 @@ Welcome to the SharpRTSP wiki!
 
 It is a good project which can be used for private networks to forward commands from one source to another.
 
-It does not support adding authorization to streams.
+It has a RtspServer but it does not support adding authorization to streams.
 
 See
 https://net7mma.codeplex.com/
