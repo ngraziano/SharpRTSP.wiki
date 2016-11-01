@@ -8,7 +8,14 @@ I release this project with the MIT license because I think it could be useful t
 
 * It has a RtspServer but it does not support adding authorization to streams which did not already have it, additionally if the source has authorization then the RtspServer will not be able to use a single stream for each different username and password because of the design of the Forwarder / Multiplexer.
 
-* It has a RtspClient example, written by Roger Hardiman, which can connect to IP cameras, send OPTIONS, DESCRIBE, SETUP and PLAY commands, process the Session Description (SDP), receive RTP over UTP (UDP mode) or RTP over RTSP (TCP mode) data or MULTICAST, process H264 RTP packets and save the video to a .264 file
+* It has a RtspClient example, written by Roger Hardiman, which can
+ + connect to IP cameras,
+ + send OPTIONS, DESCRIBE, SETUP and PLAY commands,
+ + process the Session Description (SDP),
+ + extract the SPS and PPS from the SDP,
+ + receive RTP over UTP (UDP mode) or RTP over RTSP (TCP mode) or RTP over MULTICAST
+ + process H264 RTP packets
+ + save the video to a .264 file
 
 The RTSPClientExample has been tested on Windows 10 (with Visual Studio) and on Mac OS X 10.11.6 (with Xamarin Studio) and on iOS (with Xamarin Studio)
 
