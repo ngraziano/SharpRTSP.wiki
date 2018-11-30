@@ -14,10 +14,9 @@ It has a RtspClient Example, written by Roger Hardiman, which can
  + authenticate with a username and password Digest
  + send OPTIONS, DESCRIBE, SETUP and PLAY commands,
  + process the Session Description (SDP),
- + extract the SPS and PPS from the SDP,
+ + receive H264 and H265 (HEVC) video and write the data to a .264 or .264 file
+ + receive G711 PCMU and PCMA, AMR and AAC Audio and write the data to a .ul, .al, .amr or .aac file
  + receive RTP over UTP (UDP mode) or RTP over RTSP (TCP mode) or RTP over MULTICAST
- + process H264 RTP packets
- + save the video to a .264 file
  + The RTSPClientExample has been tested on Windows 10 (with Visual Studio) and on Mac OS X 10.11.6 (with Xamarin Studio) and on iOS (with Xamarin Studio)
 
 
